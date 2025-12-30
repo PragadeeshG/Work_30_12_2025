@@ -1,0 +1,16 @@
+create table if not exists advanced_level_retail_window_encryption(
+advanced_encryption_id bigint not null,
+encryption_profile_name varchar(255) null,
+algorithm_suite varchar(255) null,
+minimum_key_length_bits bigint null,
+key_management_system varchar(255) null,
+encryption_policy_type varchar(255) null,
+tokenization_enabled varchar(255) null,
+field_level_encryption varchar(255) null,
+envelope_encryption_enabled varchar(255) null,
+key_vault_location varchar(255) null,
+audit_logging_enabled varchar(255) null,
+rotation_schedule_cron varchar(255) null,
+compliance_framework varchar(255) null,
+status varchar(255) null,
+constraint advanced_level_retail_window_encryption_pk primary key(advanced_encryption_id));

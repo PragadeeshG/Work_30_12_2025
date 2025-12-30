@@ -1,0 +1,15 @@
+create table if not exists entry_level_retail_window_encryption(
+entry_encryption_id bigint not null,
+encryption_profile_name varchar(255) null,
+algorithm_name varchar(255) null,
+key_length_bits bigint null,
+encryption_mode varchar(255) null,
+padding_scheme varchar(255) null,
+supported_channels varchar(255) null,
+is_hardware_backed varchar(255) null,
+key_rotation_days bigint null,
+data_classification varchar(255) null,
+compliance_standard varchar(255) null,
+status varchar(255) null,
+last_rotated_string varchar(255) null,
+constraint entry_level_retail_window_encryption_pk primary key(entry_encryption_id));
